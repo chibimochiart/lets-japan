@@ -19,6 +19,10 @@
     src: url('fonts/NotoSansJP-Black.ttf') format('truetype');
 }  
 
+@font-face {
+    font-family: 'NotoSansJP Regular';
+    src: url('fonts/NotoSansJP-Regular.ttf') format('truetype');
+}  
 
 @font-face {
     font-family: 'Zain Regular';
@@ -30,10 +34,8 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "LexendDeca Regular";
-    color: rgb(255, 255, 255);
-    text-shadow: 0px 0px 3px rgb(0, 0, 0);
-    font-size: 20px;
-    align-items: center;
+    font-size: 22px;
+    scroll-behavior: smooth;
 }
 
 .logo{
@@ -50,6 +52,7 @@
     top: 0;
     left: 0;
     width: 100%;
+    height: 10vh;
     padding: 20px 100px;
     background: rgba(255, 255, 255);
     display: flex;
@@ -58,7 +61,7 @@
     z-index: 100;
 }
 
-.navbar a {
+.navbar a{
     position: relative;
     font-size: 18px;
     color: red;
@@ -68,6 +71,7 @@
     text-shadow: 0px 0px 5px rgb(255, 221, 221);
     left: 0%;
 }
+
 
 .navbar a::before {
     content: '';
@@ -100,7 +104,8 @@
     font-size: 10vh;
     font-family: "LexendDeca Regular";
     color: rgb(255, 255, 255);
-    text-shadow: 0px 0px 3px rgb(0, 0, 0);
+    text-shadow:  0px 0px 3px black,
+    0px 0px 6px black;
     text-align: center;
     margin-bottom: 1vh;
 }
@@ -111,7 +116,8 @@
     margin: 0 auto;
     line-height: 1.5;
     color: rgb(255, 255, 255);
-    text-shadow: 0px 0px 3px rgb(0, 0, 0);
+    text-shadow:  0px 0px 3px black,
+    0px 0px 6px black;
     text-align: center;
 }
 
@@ -124,12 +130,48 @@
     margin-top: -2vh;
 }
 
-.center_container {
-    position: relative;
+.article {
+    position:relative;
     background-size: cover;
     display: flex;
     align-content: center;
     justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%;
+    overflow: hidden;
+}
+
+.article h1{
+    color: black; 
+    text-shadow: 0px 0px 5px white;
+    width: 60vw;
+}
+
+.article h2{
+    color: black; 
+    text-shadow: 0px 0px 5px white;
+    width: 60vw;
+}
+
+.article p,
+.article ul{
+    color: black; 
+    text-shadow: 0px 0px 5px white; 
+    width: 60vw; 
+    padding: 4rem;
+    text-align: justify;
+    text-shadow: none; 
+    font-family: NotoSansJP Regular;
+}
+
+.center_container {
+    position:relative;
+    background-size: cover;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
     height: 60vh;
     width: 100%;
 }
@@ -140,6 +182,7 @@
     display: flex;
     align-content: left;
     justify-content: left;
+    align-items: center;
     height: 60vh;
     width: 100%;
 }
@@ -150,40 +193,56 @@
     display: flex;
     align-content: right;
     justify-content: right;
+    align-items: center;
     height: 60vh;
     width: 100%;
 }
 
 .overlay {
     inset: 0;
-    position: inherit;
+    position: relative;
     background-size: cover;
     display: inherit;
     align-content:inherit;
+    align-items:inherit;
     justify-content: inherit;
-    height: 60vh;
+    height: inherit;
     background-color: rgba(0, 0, 0, 0.3);
     width: 100%;
+    overflow: hidden;
+}
+
+.image_overlay {
+    inset: 0;
+    position: relative;
+    background-size: cover;
+    display: inherit;
+    align-content:inherit;
+    align-items:inherit;
+    justify-content: inherit;
+    height: inherit;
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 100%;
+    background-size: contain;
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-color: rgb(255,255,255,0);
 }
 
 .other_content {
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* horizontally center */
-    justify-content: center; /* vertically center if needed */
-    text-align: center;
-}
-
-.other_content * {
-    color:rgb(255, 255, 255);
+    opacity: 100%;
+    color: white;
     text-shadow:  0px 0px 3px black,
     0px 0px 6px black,
     0px 0px 9px black;
-    display: block;
-    width: 40vw;
+    display: flex;
+    flex-direction: column;
     text-align: center;
     align-items: center;
     align-content: center;
+    justify-content: center;
+    width: 40vw;
+    overflow: hidden;
 }
 
 .other_content p {
@@ -197,8 +256,21 @@
 }
 
 .other_content h1 {
-    font-size: 3vh;
+    font-size: 6vh;
     font-weight: bolder;
+}
+
+.other_content h3 {
+    font-size: 2vh;
+    font-weight: bolder;
+}
+
+.other_content h2 {
+    font-weight: bolder;
+}
+
+.other_content ul {
+    list-style: none;
 }
 
 .japan-button {
@@ -215,11 +287,154 @@
     text-align: center;
 }
 
+.japan-button-shadow {
+    text-decoration: none;
+    background: rgb(255, 0, 0);
+    color: white;
+    padding: 12px 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-family: "LexendDeca Regular";
+    text-shadow: 0px 0px 5px rgba(255, 221, 221, 0.5);
+    width: 20vw;
+    transition: all 0.3s ease;
+    text-align: center;
+    box-shadow: 0px 0px 9px black;
+}
+
 .japan-button:hover {
     background: darkred;
     transform: translateY(-2px);
 }
 
+
+.japan-button-shadow:hover {
+    background: darkred;
+    transform: translateY(-2px);
+}
+
+.slider-container {
+    padding: 2rem;
+}
+
+.slider-wrapper {
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.slider {
+    display: flex;
+    overflow-x: auto;
+    height: 60vh;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 1.5rem 3rem -0.75rem rgba(0, 0, 0, 0.3);
+    border-radius: 0.5rem;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.slider::-webkit-scrollbar {
+    display: none; 
+}
+
+.slider img {
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+    height: 100%;   
+    width: 100%; 
+    object-fit: cover;
+    aspect-ratio: 16/9;
+    scroll-margin-left: 0; 
+    scroll-margin-top: 0;
+}
+
+.slide {
+    flex: 1 0 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.slide h2, 
+.slide p {
+    text-shadow: 0px 0px 3px black,
+                 0px 0px 6px black,
+                 0px 0px 9px black;
+}
+
+.slide h1{
+    font-size: 20vh;
+    opacity: 85%;
+    text-shadow:  0px 0px 3px black,
+    0px 0px 6px black;
+}
+
+.slider-nav {
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    bottom: 1.25rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.658);
+    padding: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 0.5rem;
+}
+
+.slider-nav a {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: lightgray;
+    opacity: 0.85;
+    transition: opacity ease 250ms;
+    transition: background-color ease 300ms;
+    box-shadow: 0px 0px 3px black,
+    0px 0px 6px black,
+    0px 0px 9px black;
+}
+
+.slider-nav a:hover{
+    opacity:1;
+    background-color: white;
+}
+
+.arrows {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    pointer-events: none; /* Allows scroll/swipe through arrows */
+}
+
+.arrow {
+    color: rgba(255,255,255);
+    padding: 0.5rem 1rem;
+    font-size: 2rem;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s;
+    pointer-events: auto; /* Make arrows clickable */
+}
+
+.arrow:hover {
+    color: red;
+}
 .parallax {
     min-height: 100%;
     background-attachment: fixed;
@@ -230,10 +445,26 @@
 
 .footer {
     display: flex;
-    align-content: right;
-    justify-content: right;
+    justify-content: flex-end; /* pushes content to the right */
+    align-items: center;       /* vertical centering */
     height: 20vh;
-    background-color: rgb(0, 31, 93, 0.4);
-    z-index:1;
+    background-color: rgb(35, 0, 0); /* moved here instead of inline */
     width: 100%;
+}
+
+.footer_text {
+    color: white;
+    text-shadow: 0px 0px 3px black,
+                 0px 0px 6px black,
+                 0px 0px 9px black;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;   /* align flex items to the right */
+    text-align: right;       /* align text inside */
+    padding-right: 5vw;
+    width: 40vw;
+}
+
+.footer_text h1{
+    font-size: 4vh;
 }

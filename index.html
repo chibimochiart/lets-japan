@@ -4,31 +4,98 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="style.css">
-        <title>Let's Japan!</title>
+        <title>Let's Japan! | Home</title>
     </head>
     <body>
         <div class="header">
             <a class="logo">Let's Japan!</a>
             <div class="navbar">
-                <a href="">Homepage</a>
-                <a href="">Japanese Basics</a>
-                <a href="">Attractions</a>
-                <a href="">Travel Tips</a>
-                <a href="">Credits</a>
+                <a href="" style="font-weight: bold;">Homepage</a>
+                <a href="tabs/music.html">Music</a>
+                <a href="tabs/games.html">Games</a>
+                <a href="tabs/anime.html">Anime</a>
+                <a href="tabs/credits.html">Credits</a>
             </div>
         </div>
         <div class="parallax" style="background-image: url(images/fuji.webp);">
-            <div style="background-image: url(images/osaka.jpg);">
-                <div class="main_container">
-                    <div class="title_block">
-                        <h1>Issou-Nippon!</h1>
-                        <p>Let's explore the beauty of what Japan has to offer!</p>
+            <!-- HOME SLIDER SECTION -->
+            <section class="slider-container" style="padding: 0;">
+                <div class="slider-wrapper" style="max-width: 100vw; ">
+                    <div class="slider" style="border-radius: 0;height: 100vh;">
+                        <div id="home-slide1" class="slide" style="background-image: url(images/spring.jpg);">
+                            <div class="overlay" style="background-color: rgba(92, 0, 0, 0.3);">
+                                <div class="title_block">
+                                    <h1>Let's Japan!</h1>
+                                    <p>Exploring Japan, through the lens of a Weeb.</p>
+                                </div>                                    
+                                <div class="arrows">
+                                    <a href="#home-slide4" class="arrow left">&#10094;</a>
+                                    <a href="#home-slide2" class="arrow right">&#10095;</a>
+                                </div>
+                           </div>
+                        </div>
+                        <div id="home-slide2" class="slide" style="background-image: url(images/hololive-concert.jpg);">
+                            <div class="overlay" style="background-color: rgba(0, 255, 255, 0.1);">
+                                <div class="title_block">
+                                    <h1>Music</h1>
+                                    <p>Discover Japan's Top Hits from J-Pop to VOCALOID.</p>
+                                </div>                                    
+                                <div class="arrows">
+                                    <a href="#home-slide1" class="arrow left">&#10094;</a>
+                                    <a href="#home-slide3" class="arrow right">&#10095;</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="home-slide3" class="slide" style="background-image: url(images/gigo_arcade.webp);">
+                            <div class="overlay" style="background-color: rgba(5, 0, 68, 0.5);">
+                                <div class="title_block">
+                                    <h1>Games</h1>
+                                    <p>Explore the Vast Gaming Scene, From Arcades to Consoles.</p>
+                                </div>                                    
+                                <div class="arrows">
+                                    <a href="#home-slide2" class="arrow left">&#10094;</a>
+                                    <a href="#home-slide4" class="arrow right">&#10095;</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="home-slide4" class="slide" style="background-image: url(images/ghibli.jpg);background-position: center;">
+                            <div class="overlay" style="background-color: rgba(115, 255, 0, 0.1);">
+                                <div class="title_block">
+                                    <h1>Anime</h1>
+                                    <p>Discover Japan's Greatest Stories from Ghibli to Shonen Epics.</p>
+                                </div>                                    
+                                <div class="arrows">
+                                    <a href="#home-slide3" class="arrow left">&#10094;</a>
+                                    <a href="#home-slide1" class="arrow right">&#10095;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-nav">
+                        <a href="#home-slide1"></a>
+                        <a href="#home-slide2"></a>
+                        <a href="#home-slide3"></a>
+                        <a href="#home-slide4"></a>
                     </div>
                 </div>
-            </div>
+            </section>
+            <section class="article" style="background-image: url(images/osaka.jpg);">
+                <div class="overlay" style="background-color: rgb(255,255,255,0.95);">
+                    <div class="other_content" style="color: black; text-shadow: 0px 0px 5px white; width: 60vw; padding: 4rem;">
+                        <h1>Hello! Welcome to my 'weeb-site'.</h1><br>
+                        <p>ようこそ！ Welcome! Nice to meet you. I'm Nouel, the creator of this website.<br>
+                        I'd like to dedicate this website to my love of Japanese culture, and Japan as a whole. Japan was introduced to me by a friend back in the fifth grade and as the years passed, it always held its place in my heart.
+                        It has been my lifelong dream to go to Japan and experience many things. From festivals to concerts, arcades bustling with music games, anime and manga bringing forth
+                        stories that hit differently, and the cutest collectibles down the streets of Akihabara. To me, Japan is my dream destination, and to experience all this first hand would be a dream come true.
+                        <br><br>
+                        Ahem, now that we got that out of the way. Let's have a look at what Japan has to offer!
+                    </p>
+                    </div>
+                </div>
+            </section>
             <div class="left_container" style="background-image: url(images/kyoto.webp); background-position: bottom center;">
                 <div class="overlay" style="background-color: rgb(35,0,0,0.5);">
-                    <div class="other_content" style="width: 50vw;">
+                    <div class="other_content">
                         <h1>What is Japan?</h1>
                         <p>Japan, also known as the land of the rising sun, is a beautiful country located in East Asia. A place where ancient traditions coincide with cutting-edge modernity, and innovation.</p>
                     </div>          
@@ -46,64 +113,61 @@
                 <div class="overlay" style="background-color: rgb(35,0,0,0.2);">
                     <div class="other_content">
                         <h1>Attractions</h1>
-                        <p>Iconic landmarks such as Shibuya Crossing, Disney SEA, Osaka Castle, Universal Studios Japan, and cultural experiences such as Yasaka Shrine, Shitenno-ji Temple, and Gōtokuji Temple</p>
+                        <p>Iconic landmarks such as Shibuya Crossing, Disney SEA, Osaka Castle, Universal Studios Japan, and cultural
+                            experiences such as Yasaka Shrine, Shitenno-ji Temple, and Gōtokuji Temple</p>
                     </div>
                </div>
             </div>
             <div style="height: 60vh;">
                 <div class="center_container" style="background-color: rgb(35,0,0,0.3);">
                     <div class="title_block" style="text-shadow: 0,0,10px,black;">
-                        <h1>Going to Japan?</h1>
-                        <p>Here's some of the basics to help you with your trip.</p>
+                        <h1>Wanna dive deeper?</h1>
+                        <p>Here's some topics about Japan, covered in this website.</p>
                     </div>
                 </div>
             </div>
-            <div class="left_container" style="background-image: url(images/japanese-text.png); background-position: center center;">
+            <div class="left_container" style="background-image: url(images/hololive-concert.jpg); background-position: bottom center;">
                 <div class="overlay" style="background-color: rgb(35,0,0,0.5);">
                     <div class="other_content">
-                        <h1>Basics of Japanese</h1>
-                        <p>Learning how to read, or simply converse in Japanese is no easy task, but even the basics can help quide you on your trip to Japan.</p>
+                        <h1>Music</h1>
+                        <p>Discover Japan’s top hits, from the catchy rhythms of J-Pop to the futuristic sounds of VOCALOID and anime
+                            soundtracks. Concerts, live idol performances, and traditional instruments like the shamisen create a diverse soundscape where old and new blend seamlessly.</p>
                         <br>
-                        <a href="#" class="japan-button">Explore More</a>
+                        <a href="tabs/music.html" class="japan-button">Explore More</a>
                     </div>
                 </div>
             </div>
-            <div class="right_container" style="background-image: url(images/disney-sea.png); background-position: center center;">
+            <div class="right_container" style="background-image: url(images/gigo_arcade.webp); background-position: center center;">
                 <div class="overlay" style="background-color: rgb(35,0,0,0.5);">
                     <div class="other_content">
-                        <h1>Not sure where to go?</h1>
-                        <p>Here's a list of the most popular attractions in Japan, catered to those who want to seek the hidden wonders of Japan, or to those who just want to relax and enjoy the views.</p>
+                        <h1>Games</h1>
+                        <p>Explore Japan's vast gaming culture, from neon-lit arcades packed with rhythm and fighting games to the
+                            world of home consoles and handheld classics. Whether it's retro nostalgia or the latest innovations, Japan remains a gamer's paradise at every level.</p>
                         <br>
-                        <a href="#" class="japan-button">Explore More</a>
+                        <a href="tabs/games.html" class="japan-button">Explore More</a>
                     </div>  
                 </div>
             </div>
-            <div class="left_container" style="background-image: url(images/konbini.jpg); background-position: center center;">
+            <div class="left_container" style="background-image: url(images/ghibli.jpg); background-position: center center;">
                 <div class="overlay" style="background-color: rgb(35,0,0,0.5);">
                     <div class="other_content">
-                        <h1>How do I...</h1>
-                        <p>Here's a list of travel tips to help you on your trip to Japan. From the best time to visit, places for public transportation, where to stay for the night, and how to budget your daily meals.</p>
+                        <h1>Anime</h1>
+                        <p>Dive into Japan's greatest stories, from the magical worlds of Studio Ghibli to the action-packed 
+                            adventures of shonen epics. Anime isn't just entertainment—it's a cultural powerhouse shaping fashion, art, and imagination across the globe.</p>
                         <br>
-                        <a href="#" class="japan-button">Explore More</a>
+                        <a href="tabs/anime.html" class="japan-button">Explore More</a>
                     </div> 
-                </div>
-            </div>
-            <div style="height: 100vh;">
-                <div class="main_container">
-                    <div class="title_block">
-                        <h1>Issou-Nippon!</h1>
-                        <p>Let's explore the beauty of what Japan has to offer!</p>
-                    </div>
                 </div>
             </div>
         </div>
     </body>
     <footer>
         <div>
-            <div class="footer" style="background-color:rgb(35,0,0);">
-                <div class="other_content">
+            <div class="footer" style="background-color:rgb(83,0,0);">
+                <div class="footer_text">
                     <h1>Let's Japan!</h1>
-                    <p>The future is here.</p>
+                    <h2 >いっしょ日本!</h2>
+                    <p >Exploring Japan,<br>through the lens of a Weeb.</p>
                 </div>
             </div>
         </div>
